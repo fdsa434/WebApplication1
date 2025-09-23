@@ -1,0 +1,34 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>Index</title>
+    <link href="~/lib/bootstrap/css/bootstrap.rtl.min.css" rel="stylesheet" />
+</head>
+<body>
+
+    <nav class="mt-5">
+
+        <center>
+
+            <a asp-controller="home" asp-action="index" class="btn btn-primary">Home</a>
+            <a asp-controller="home" asp-action="About" class="btn btn-warning">about us</a>
+            <a asp-controller="home" asp-action="index" class="btn btn-light">contact us</a>
+            <a asp-controller="home" asp-action="index" class="btn btn-success">privacy</a>
+            <a asp-controller="AccounrController1" asp-action="login" class="btn btn-danger">log in</a>
+            <a asp-controller="AccounrController1" asp-action="register" class="btn btn-dark">register</a>
+
+        </center>
+    </nav>
+    <div>
+        @RenderBody()
+    </div>
+
+    <center>
+        <footer class="m-5 bg-danger">
+            copyrights @DateTime.Now
+
+        </footer>
+    </center>
+</body>
+</html>
